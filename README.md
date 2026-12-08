@@ -1,6 +1,6 @@
 ![Word Play](./assets/hero.svg)
 
-### [**📦 View Word Play (v3.3.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Word Play (v3.3.7) Installation & Checksums (`https://theabctribe.com/r/word-play-mod`)**](https://theabctribe.com/r/word-play-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -90,3 +90,8 @@ word-play-mod/
 ## Indexed Queries & Topics
 
 `word play` · `word play mod` · `word play v3.3.7` · `word play windows 11` · `word play x64` · `word play download` · `word play github` · `word play 2026` · `word play portable` · `word play setup` · `word play config` · `word play release`
+
+
+---
+### Search Queries & Indexed Tags
+`word play cheat` · `word play cheats` · `word play trainer` · `word play hack` · `word play esp` · `word play aimbot` · `word play wallhack` · `word play mod menu` · `word play mod` · `word play script` · `word play free download` · `word play 2026`
